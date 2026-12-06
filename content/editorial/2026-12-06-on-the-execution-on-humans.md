@@ -1,5 +1,5 @@
 ---
-title: On executing humans
+title: On the execution of humans
 description: ""
 date: 2026-12-06T05:01:00.762Z
 preview: ""
