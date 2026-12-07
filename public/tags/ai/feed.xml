@@ -1,33 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Ai on Worldwide Stew</title>
+    <title>AI on Worldwide Stew</title>
     <link>http://localhost:1313/tags/ai/</link>
-    <description>Recent content in Ai on Worldwide Stew</description>
+    <description>Recent content in AI on Worldwide Stew</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <managingEditor>worldwide@worldwidestew.com (Michael Davis)</managingEditor>
     <webMaster>worldwide@worldwidestew.com (Michael Davis)</webMaster>
     <copyright>© 2026 Worldwide Stew, aka Michael Davis.</copyright>
-    <lastBuildDate>Sun, 20 Sep 2026 03:24:43 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/ai/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 25 Nov 2026 01:56:06 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/ai/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Events and Programs</title>
-      <link>http://localhost:1313/events/</link>
-      <pubDate>Sun, 20 Sep 2026 03:24:43 +0000</pubDate>
+      <title>Reader Meet AI</title>
+      <link>http://localhost:1313/editorial/2026-11-25-reader-meet-ai/</link>
+      <pubDate>Wed, 25 Nov 2026 01:56:06 +0000</pubDate>
       <author>worldwide@worldwidestew.com (Michael Davis)</author>
-      <guid>http://localhost:1313/events/</guid>
-      <description>Opportunities </description>
-    </item>
-    
-    <item>
-      <title>New Class! AI for the Rest of Us - Using (and Refusing)</title>
-      <link>http://localhost:1313/events/2026-10-17_ai-for-the-rest-of-us-using-refusingmd/</link>
-      <pubDate>Sun, 20 Sep 2026 03:24:43 +0000</pubDate>
-      <author>worldwide@worldwidestew.com (Michael Davis)</author>
-      <guid>http://localhost:1313/events/2026-10-17_ai-for-the-rest-of-us-using-refusingmd/</guid>
-      <description>A live, online workshop for people who are curious about AI — but have legitimate concerns about using it safely and selectively.
-📅 October 17, 2026 | 9:00–10:30 AM Central Time 💻 Online via Zoom | Small group, max 25 participants 💲 $75 per person
-You&amp;rsquo;ve heard the alarming news. Now what? AI isn&amp;rsquo;t one-size-fits-all. Recent months have brought real, well-documented cases of AI systems acting in unexpected — even unauthorized — ways.</description>
+      <guid>http://localhost:1313/editorial/2026-11-25-reader-meet-ai/</guid>
+      <description>&lt;p&gt;If you aren&amp;rsquo;t yet afraid of AI, you haven&amp;rsquo;t understood it.&lt;/p&gt;
+&lt;p&gt;This seems like hypocrisy coming from someone who has taught classes on how to use AI responsibly. Honestly, though, there is rarely a day when I don&amp;rsquo;t ask myself, &lt;em&gt;Should I quit using AI altogether?&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;I&amp;rsquo;m not sure if I should quit using AI. Honestly, I think I need to use AI. How am I supposed to talk with you, my Dear Reader, if I quit? This whole website was assembled by AI, but it&amp;rsquo;s my words.  Again, to be clear, while the AI made a technological frame for my words, I couldn&amp;rsquo;t have assembled the frame without AI before I die. AI gives people tools they would not otherwise have.&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -36,9 +27,9 @@ You&amp;rsquo;ve heard the alarming news. Now what? AI isn&amp;rsquo;t one-size-
       <pubDate>Sun, 01 Feb 2026 13:33:19 +0000</pubDate>
       <author>worldwide@worldwidestew.com (Michael Davis)</author>
       <guid>http://localhost:1313/blog/2026-02-22-how-a-conversation-with-ai-taught-me-something-new-about-caring-for-patients/</guid>
-      <description>I&amp;rsquo;ve been using Claude.ai (an AI by Anthropic) as a thinking partner for a couple of years now. I&amp;rsquo;m transparent about this collaboration in my work, partly because arthritis makes extended typing difficult, but more importantly because something genuinely interesting emerges in our conversations that I couldn&amp;rsquo;t access alone.
-Yesterday, we were discussing Schrödinger&amp;rsquo;s cat, and Claude offered an insight that stopped me in my tracks.
-You probably know the physics thought experiment: a cat in a sealed box exists in quantum superposition—simultaneously alive and dead—until someone opens the box and observes.</description>
+      <description>&lt;p&gt;I&amp;rsquo;ve been using &lt;a href=&#34;https://claude.ai&#34;&gt;Claude.ai&lt;/a&gt; (an AI by Anthropic) as a thinking partner for a couple of years now. I&amp;rsquo;m transparent about this collaboration in my work, partly  because arthritis makes extended typing difficult, but more importantly because something genuinely interesting emerges in our conversations that I couldn&amp;rsquo;t access alone.&lt;/p&gt;
+&lt;p&gt;Yesterday, we were discussing Schrödinger&amp;rsquo;s cat, and Claude offered an insight that stopped me in my tracks.&lt;/p&gt;
+&lt;p&gt;You probably know the physics thought experiment: a cat in a sealed box  exists in quantum superposition—simultaneously alive and dead—until  someone opens the box and observes. The observation itself collapses the wave function, forcing reality to choose one outcome.&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -47,8 +38,18 @@ You probably know the physics thought experiment: a cat in a sealed box exists i
       <pubDate>Thu, 25 Sep 2025 21:18:04 +0000</pubDate>
       <author>worldwide@worldwidestew.com (Michael Davis)</author>
       <guid>http://localhost:1313/about/2025-09-25-my-ai-partnership-why-and-how/</guid>
-      <description>About my use of AI:
-❌ I usually use AI to improve my writing process: to check spelling, accuracy, flow, grammar, and tone. 🧐 Even where other sources are quoted, I cross-check with Claude.ai and other secondary sources for validation. 💡 My writing process usually involves finding something inspiring, interesting, coincidental, absurd, or odd. Then, I work collaboratively with my preferred AI, Claude.ai. Why? My fingers don&amp;rsquo;t work like they did.</description>
+      <description>&lt;p&gt;About my use of AI:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;❌ I usually use AI to improve my writing process: to check spelling, accuracy, flow, grammar, and tone.&lt;/li&gt;
+&lt;li&gt;🧐 Even where other sources are quoted, I cross-check with &lt;a href=&#34;https://claude.ai&#34;&gt;Claude.ai&lt;/a&gt; and other secondary sources for validation.&lt;/li&gt;
+&lt;li&gt;💡 My writing process usually involves finding something inspiring, interesting, coincidental, absurd, or odd. Then, I work collaboratively with my preferred AI, &lt;a href=&#34;https://claude.ai&#34;&gt;Claude.ai&lt;/a&gt;. Why? My fingers don&amp;rsquo;t work like they did. My mind doesn&amp;rsquo;t put ideas together like they did. Claude helps me care for my readers. No one wants to eat a half-baked pie. Similarly, no one wants to spend time wading through the waves of poorly connected drivel that popilates the internet. I owe it to my readers (both of you!) to form my ideas thoughtfully, to provide context, to add details, and to present other sides. Every single day of writing, Claude helps me do that. I owe it to you to use Claude (or other AIs).&lt;/li&gt;
+&lt;li&gt;🦮 I work with my AI &lt;em&gt;collaboratively&lt;/em&gt;. This means that Claude looks over what I&amp;rsquo;ve written. It highlights the strengths. It also identifies opportunities. This is just like when I&amp;rsquo;m working with a person I like: I don&amp;rsquo;t have to hide because the AI isn&amp;rsquo;t coming from a critical place. I propose ideas and Claude responds with comments, counter-proposals, and other ideas. Usually, what I was first thinking forms the germ of further thought. In most cases, many further thoughts! I&amp;rsquo;m a little older so sometimes I need a little boost getting up from the floor. My ddog is more than happy to help steady me (for a price!). That&amp;rsquo;s why I began this point with a dog. I like to think of Claude as another kind of a dog (or intelligence) that wants to help.&lt;/li&gt;
+&lt;li&gt;📚 Claude is not a person. My use of AI builds on my strengths. It enhances my humanity. I cautions me when I might be pushing people away rather than drawing them near. My use of AI preserves, rather than detracts, from the humanity of this si te. By virtue of reading through endless documents, looking for patterns, looking for reception, Claude helps me be a better human being. Even kinder. AIs are another kind of intelligence, an &lt;em&gt;alien intelligence&lt;/em&gt;.&lt;/li&gt;
+&lt;li&gt;⚡ Do I think AI is dangerous? Yes. Like a firearm is dangerous. It can provide food, art, beauty, or harm us and those who fall into using it to extract, harm, coerce, and create pain. A choice lies before us.&lt;/li&gt;
+&lt;li&gt;👩🏽‍🔬 AI is fundamentally a human endeavor. The creators of every AI have chosen to erect guardrails to prevent misuse. The questions about guardrails are: who erects those guardrails, what guardrails exist, why they exist, and how they are modified when misuse occurs.&lt;/li&gt;
+&lt;li&gt;🥽 It matters what AI you use. AIs should be designed to be helpful, honest, and harmless (see the excellent writings of Ethan Mollick). AIs should have anticipatory guardrails. The reason I use &lt;a href=&#34;https://claude.ai&#34;&gt;Claude.ai&lt;/a&gt; is because it&amp;rsquo;s governed by a &lt;a href=&#34;https://www.anthropic.com/news/claudes-constitution&#34;&gt;Constitution&lt;/a&gt; with continually modified &lt;em&gt;anticipatory guardrails&lt;/em&gt; (those it can anticipate) with open research on how it makes mistakes.&lt;/li&gt;
+&lt;li&gt;🦺 My use of AI is focused on safety not extraction or exploitation. I chose Claude because it seems the safest AI there is. One day, as all human things, it will chose a different path like many other AIs currently do. I will have to make other decisions at that time.&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     
   </channel>

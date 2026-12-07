@@ -9,25 +9,14 @@
     <managingEditor>worldwide@worldwidestew.com (Michael Davis)</managingEditor>
     <webMaster>worldwide@worldwidestew.com (Michael Davis)</webMaster>
     <copyright>© 2026 Worldwide Stew, aka Michael Davis.</copyright>
-    <lastBuildDate>Sun, 20 Sep 2026 03:24:43 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/education/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 25 Nov 2026 22:51:55 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/education/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Events and Programs</title>
-      <link>http://localhost:1313/events/</link>
-      <pubDate>Sun, 20 Sep 2026 03:24:43 +0000</pubDate>
+      <title>Classes, Resources, and Opportunities</title>
+      <link>http://localhost:1313/resources/</link>
+      <pubDate>Wed, 25 Nov 2026 22:51:55 +0000</pubDate>
       <author>worldwide@worldwidestew.com (Michael Davis)</author>
-      <guid>http://localhost:1313/events/</guid>
-      <description>Opportunities </description>
-    </item>
-    
-    <item>
-      <title>New Class! AI for the Rest of Us - Using (and Refusing)</title>
-      <link>http://localhost:1313/events/2026-10-17_ai-for-the-rest-of-us-using-refusingmd/</link>
-      <pubDate>Sun, 20 Sep 2026 03:24:43 +0000</pubDate>
-      <author>worldwide@worldwidestew.com (Michael Davis)</author>
-      <guid>http://localhost:1313/events/2026-10-17_ai-for-the-rest-of-us-using-refusingmd/</guid>
-      <description>A live, online workshop for people who are curious about AI — but have legitimate concerns about using it safely and selectively.
-📅 October 17, 2026 | 9:00–10:30 AM Central Time 💻 Online via Zoom | Small group, max 25 participants 💲 $75 per person
-You&amp;rsquo;ve heard the alarming news. Now what? AI isn&amp;rsquo;t one-size-fits-all. Recent months have brought real, well-documented cases of AI systems acting in unexpected — even unauthorized — ways.</description>
+      <guid>http://localhost:1313/resources/</guid>
+      <description></description>
     </item>
     
   </channel>

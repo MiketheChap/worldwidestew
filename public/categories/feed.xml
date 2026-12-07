@@ -9,38 +9,38 @@
     <managingEditor>worldwide@worldwidestew.com (Michael Davis)</managingEditor>
     <webMaster>worldwide@worldwidestew.com (Michael Davis)</webMaster>
     <copyright>© 2026 Worldwide Stew, aka Michael Davis.</copyright>
-    <lastBuildDate>Sat, 31 Oct 2026 17:15:03 +0000</lastBuildDate><atom:link href="http://localhost:1313/categories/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 06 Dec 2026 05:01:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/categories/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Humanity</title>
       <link>http://localhost:1313/categories/humanity/</link>
-      <pubDate>Sat, 31 Oct 2026 17:15:03 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 05:01:00 +0000</pubDate>
       <author>worldwide@worldwidestew.com (Michael Davis)</author>
       <guid>http://localhost:1313/categories/humanity/</guid>
       <description></description>
     </item>
     
     <item>
+      <title>Politics</title>
+      <link>http://localhost:1313/categories/politics/</link>
+      <pubDate>Sun, 06 Dec 2026 05:01:00 +0000</pubDate>
+      <author>worldwide@worldwidestew.com (Michael Davis)</author>
+      <guid>http://localhost:1313/categories/politics/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Inspiration</title>
       <link>http://localhost:1313/categories/inspiration/</link>
-      <pubDate>Mon, 26 Oct 2026 17:28:10 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 14:29:01 +0000</pubDate>
       <author>worldwide@worldwidestew.com (Michael Davis)</author>
       <guid>http://localhost:1313/categories/inspiration/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>Events</title>
-      <link>http://localhost:1313/categories/events/</link>
-      <pubDate>Sun, 20 Sep 2026 03:24:43 +0000</pubDate>
-      <author>worldwide@worldwidestew.com (Michael Davis)</author>
-      <guid>http://localhost:1313/categories/events/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>Learning</title>
       <link>http://localhost:1313/categories/learning/</link>
-      <pubDate>Sun, 20 Sep 2026 03:24:43 +0000</pubDate>
+      <pubDate>Wed, 25 Nov 2026 22:51:55 +0000</pubDate>
       <author>worldwide@worldwidestew.com (Michael Davis)</author>
       <guid>http://localhost:1313/categories/learning/</guid>
       <description></description>
@@ -49,9 +49,27 @@
     <item>
       <title>Psychology</title>
       <link>http://localhost:1313/categories/psychology/</link>
-      <pubDate>Tue, 31 Mar 2026 13:26:01 +0000</pubDate>
+      <pubDate>Wed, 25 Nov 2026 22:51:55 +0000</pubDate>
       <author>worldwide@worldwidestew.com (Michael Davis)</author>
       <guid>http://localhost:1313/categories/psychology/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Society</title>
+      <link>http://localhost:1313/categories/society/</link>
+      <pubDate>Wed, 25 Nov 2026 01:56:06 +0000</pubDate>
+      <author>worldwide@worldwidestew.com (Michael Davis)</author>
+      <guid>http://localhost:1313/categories/society/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Support</title>
+      <link>http://localhost:1313/categories/support/</link>
+      <pubDate>Mon, 23 Nov 2026 01:11:42 +0000</pubDate>
+      <author>worldwide@worldwidestew.com (Michael Davis)</author>
+      <guid>http://localhost:1313/categories/support/</guid>
       <description></description>
     </item>
     
@@ -79,15 +97,6 @@
       <pubDate>Fri, 19 Dec 2025 23:36:27 +0000</pubDate>
       <author>worldwide@worldwidestew.com (Michael Davis)</author>
       <guid>http://localhost:1313/categories/strength/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Society</title>
-      <link>http://localhost:1313/categories/society/</link>
-      <pubDate>Fri, 28 Nov 2025 15:45:08 +0000</pubDate>
-      <author>worldwide@worldwidestew.com (Michael Davis)</author>
-      <guid>http://localhost:1313/categories/society/</guid>
       <description></description>
     </item>
     

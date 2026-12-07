@@ -9,14 +9,14 @@
     <managingEditor>worldwide@worldwidestew.com (Michael Davis)</managingEditor>
     <webMaster>worldwide@worldwidestew.com (Michael Davis)</webMaster>
     <copyright>© 2026 Worldwide Stew, aka Michael Davis.</copyright>
-    <lastBuildDate>Sun, 20 Sep 2026 03:24:43 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/classes/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 25 Nov 2026 22:51:55 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/classes/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Events and Programs</title>
-      <link>http://localhost:1313/events/</link>
-      <pubDate>Sun, 20 Sep 2026 03:24:43 +0000</pubDate>
+      <title>Classes, Resources, and Opportunities</title>
+      <link>http://localhost:1313/resources/</link>
+      <pubDate>Wed, 25 Nov 2026 22:51:55 +0000</pubDate>
       <author>worldwide@worldwidestew.com (Michael Davis)</author>
-      <guid>http://localhost:1313/events/</guid>
-      <description>Opportunities </description>
+      <guid>http://localhost:1313/resources/</guid>
+      <description></description>
     </item>
     
   </channel>

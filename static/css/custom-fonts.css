@@ -1,0 +1,25 @@
+@font-face { font-family: "Lato"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("/fonts/lato-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lato"; font-weight: 700; font-style: normal; font-display: swap;
+  src: url("/fonts/lato-latin-700-normal.woff2") format("woff2"); }
+
+@font-face { font-family: "Merriweather"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("/fonts/merriweather-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Merriweather"; font-weight: 400; font-style: italic; font-display: swap;
+  src: url("/fonts/merriweather-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Merriweather"; font-weight: 700; font-style: normal; font-display: swap;
+  src: url("/fonts/merriweather-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Merriweather"; font-weight: 700; font-style: italic; font-display: swap;
+  src: url("/fonts/merriweather-latin-700-italic.woff2") format("woff2"); }
+
+:root {
+  --body-font: "Merriweather", Georgia, serif;
+  --heading-font: "Lato", "Helvetica Neue", Arial, sans-serif;
+}
+body { font-weight: 400; line-height: 1.7; }
+strong, b { font-weight: 700; }
+h1, h2, h3, h4, h5, h6 { font-weight: 700; }
+
+nav a { font-family: var(--heading-font); font-weight: 700; }
+
+input, button { font-family: inherit; }
